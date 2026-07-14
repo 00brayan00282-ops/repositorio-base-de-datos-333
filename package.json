@@ -1,0 +1,14 @@
+{
+  "name": "supabase-node-evidence",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Proyecto de evidencia para conectar JavaScript a Supabase",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
